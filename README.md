@@ -1,6 +1,8 @@
 # Welcome! I'm Bilal 👋
 
-I'm well-versed in both data science and data analytics. However, i intend to become full stack data professional. I have honed my skills over years of hands-on experience. From creating dashboards, developing machine learning models to engineering efficient ETL pipelines, I aim to discover hidden insights in world of messy data. Lets find hidden gems in your data.
+I'm a Data Scientist / AI Engineer on the **Samsung C&T Data Team** (Aug 2025 – present), based in Seoul.
+
+Seven years across the full data stack, learned in that order: analytics, then machine learning, then the data engineering supporting both, and now production AI agents. That covers classical ETL, where correctness means the numbers reconcile, and AI pipelines, where output is scored against a golden dataset instead. I work with the stakeholders who own the problem to agree the scope and define the metric that decides success, then deliver and own the result.
 
 ---
 
@@ -8,15 +10,19 @@ I'm well-versed in both data science and data analytics. However, i intend to be
 
 | Category           | Tools                                                                 |
 |--------------------|----------------------------------------------------------------------|
-| Programming        | Python 🐍, SQL 📊, R 📈 , PySpark                                      |
-| Warehousing        | Redshift 🏠                                                |
-| Orchestration      | Apache Airflow 🌬️                                    |
-| Visualization      | Tableau 📊, Apache Superset 📈 , Power BI, Salesforce 💼                  |
-| Cloud              | AWS ☁️ (MWAA Airflow 🌬️, Athena 🔍, EC2 🖥️, S3 📂, Lambda 🔄, Glue 🧩, Redshift 🏠, EMR 🚀, EKS 🛠️) |
-| DevOps             | Docker 🐳, GitHub Actions ⚙️                                      |
+| Programming        | Python 🐍, SQL 📊, R 📈, PySpark                                      |
+| AI / ML            | LangGraph, RAG & Graph RAG, TensorFlow, scikit-learn, XGBoost, LightGBM |
+| Warehousing        | Redshift 🏠, Athena 🔍, DuckDB, PostgreSQL, Neo4j                      |
+| Orchestration      | Apache Airflow 🌬️                                                     |
+| Visualization      | Tableau 📊, Apache Superset 📈, Power BI, Streamlit                    |
+| Cloud              | AWS ☁️ (Bedrock, Neptune, MWAA Airflow 🌬️, Athena 🔍, EC2 🖥️, S3 📂, Lambda 🔄, Glue 🧩, Redshift 🏠, EMR 🚀, EKS 🛠️) |
+| CRM / Analytics    | Salesforce 💼, Amplitude, GA4                                          |
+| DevOps             | Docker 🐳, GitHub Actions ⚙️                                           |
 
 ---
 
 ## 📫 Let's Connect!
+- [Portfolio](https://mbilalnust.github.io/BilalPortfolio)
 - [LinkedIn](https://www.linkedin.com/in/m-bilal/)
+- [Google Scholar](https://scholar.google.com/citations?user=C2Eqb6oAAAAJ&hl=en) — three peer-reviewed papers on transportation and mobility
 - Email: mbilalnust@gmail.com
